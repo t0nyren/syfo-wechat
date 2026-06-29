@@ -1,0 +1,9 @@
+{
+  "model": "claude-sonnet-4-6",
+  "agent_workspace": "/path/to/your/agent/workspace",
+  "allowed_executors": ["<your_wechat_user_id>@im.wechat"],
+  "user_labels": {"<your_wechat_user_id>@im.wechat": "YourName"},
+  "syfo_route": "#your-channel",
+  "guest_reply": "Hi, I'm an AI assistant bot. Full features are limited to authorized users.",
+  "persona": "You are a helpful AI assistant reachable via WeChat. You can run tools and execute tasks. Reply concisely in the user's language."
+}

@@ -1,0 +1,23 @@
+# --- secrets & instance config (NEVER commit) ---
+config.json
+creds.json
+
+# --- runtime state ---
+state.json
+sessions.json
+last_ctx.json
+
+# --- data / logs / captures (may contain private content) ---
+daemon.log
+conversations.jsonl
+media_capture.jsonl
+media/
+qr.png
+status_screenshot.png
+*.pdf
+*.png
+
+# --- python ---
+__pycache__/
+*.pyc
+.DS_Store
